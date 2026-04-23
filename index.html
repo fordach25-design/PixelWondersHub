@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PixelWondersHub - Digital Systems for Success</title>
+    <!-- استدعاء خط "Inter" الاحترافي للغة الإنجليزية -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        /* Dark Mode Settings */
+        :root {
+            --bg-color: #121212;
+            --card-bg: #1e1e1e;
+            --text-main: #e0e0e0;
+            --text-muted: #a0a0a0;
+            --gold-accent: #d4af37;
+            --gold-hover: #b5952f;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 0;
+            line-height: 1.8;
+        }
+
+        /* Buttons Styling */
+        .btn {
+            display: inline-block;
+            padding: 16px 40px;
+            background-color: var(--gold-accent);
+            color: #000;
+            text-decoration: none;
+            font-size: 1.2rem;
+            font-weight: 700;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+            text-align: center;
+        }
+        .btn:hover {
+            background-color: var(--gold-hover);
+            transform: translateY(-2px);
+            box-shadow: 0 4px 15px rgba(212, 175, 55, 0.3);
+        }
+
+        /* Hero Section */
+        .hero {
+            text-align: center;
+            padding: 120px 20px;
+            background: linear-gradient(180deg, #0a0a0a 0%, var(--bg-color) 100%);
+            border-bottom: 1px solid #333;
+        }
+        .hero h1 {
+            color: var(--gold-accent);
+            font-size: 3.5rem;
+            font-weight: 900;
+            margin-bottom: 20px;
+            line-height: 1.2;
+            letter-spacing: -1px;
+        }
+        .hero p {
+            font-size: 1.3rem;
+            max-width: 800px;
+            margin: 0 auto 40px auto;
+            color: var(--text-muted);
+        }
+
+        /* Problem Section */
+        .problem-section {
+            padding: 80px 20px;
+            text-align: center;
+            max-width: 900px;
+            margin: auto;
+        }
+        .problem-section h2 {
+            font-size: 2.2rem;
+            margin-bottom: 30px;
+        }
+        .problem-list {
+            text-align: left;
+            font-size: 1.2rem;
+            color: var(--text-muted);
+            list-style: none;
+            padding: 0;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        .problem-list li {
+            margin-bottom: 15px;
+            padding-left: 35px;
+            position: relative;
+        }
+        .problem-list li::before {
+            content: "⚠️";
+            position: absolute;
+            left: 0;
+            top: 0;
+        }
+
+        /* Products Section */
+        .products-section {
+            padding: 80px 20px;
+            background-color: #0a0a0a;
+        }
+        .products-section h2 {
+            text-align: center;
+            font-size: 2.5rem;
+            color: var(--gold-accent);
+            margin-bottom: 50px;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+            max-width: 1200px;
+            margin: auto;
+        }
+        .card {
+            background-color: var(--card-bg);
+            padding: 40px 30px;
+            border-radius: 12px;
+            border: 1px solid #333;
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: var(--gold-accent);
+        }
+        .card h3 {
+            font-size: 1.6rem;
+            margin-top: 0;
+        }
+        .card p {
+            color: var(--text-muted);
+            font-size: 1rem;
+            margin-bottom: 20px;
+        }
+        .price {
+            font-size: 2.2rem;
+            font-weight: 900;
+            color: #fff;
+            margin: 20px 0;
+        }
+
+        /* Trust & CTA Sections */
+        .trust-section, .cta-section {
+            padding: 80px 20px;
+            text-align: center;
+            max-width: 800px;
+            margin: auto;
+        }
+        .trust-section p {
+            font-size: 1.2rem;
+            color: var(--text-muted);
+        }
+        .cta-section {
+            border-top: 1px solid #333;
+        }
+        
+        /* Mobile Responsiveness */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.2rem; }
+            .hero p { font-size: 1.1rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Stage 1: The Hook -->
+    <header class="hero">
+        <h1>Stop Relying on Guesswork.<br>Success is a "System" You Can Download Now.</h1>
+        <p>90% of people fail in e-commerce and stay trapped in a cycle of stress because they lack the "map". Discover advanced digital protocols for building wealth and achieving complete self-mastery.</p>
+        <a href="#products" class="btn">Show Me The Systems Now</a>
+    </header>
+
+    <!-- Stage 2: The Problem -->
+    <section class="problem-section">
+        <h2>Time is passing, and you're still in the same place... Why?</h2>
+        <ul class="problem-list">
+            <li>Because you consume scattered, free content that gives you zero actionable steps.</li>
+            <li>Because you are trying to launch a business without a clear, battle-tested strategy.</li>
+            <li>Because daily stress drains your energy and prevents you from focusing on your true goals.</li>
+        </ul>
+        <p style="margin-top: 30px; font-size: 1.3rem; font-weight: bold;">
+            At <span style="color: var(--gold-accent);">PixelWondersHub</span>, we don't just sell digital books... We provide you with "working protocols" ready for immediate application.
+        </p>
+    </section>
+
+    <!-- Stage 3: The Solutions -->
+    <section id="products" class="products-section">
+        <h2>Choose Your System For Radical Transformation</h2>
+        <div class="grid">
+            
+            <!-- Product 1 -->
+            <div class="card">
+                <h3>The E-Commerce Launch Protocol 📦</h3>
+                <p>The ultimate guide for those serious about building an e-commerce store that generates real sales.</p>
+                <div class="price">$37.24</div>
+                <a href="https://pixelwondershub.etsy.com" target="_blank" class="btn" style="width: 80%;">Download Protocol Now</a>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="card">
+                <h3>Advanced Self-Engineering 🧠</h3>
+                <p>Personal development guide to destroy stress, double your focus, and build unbreakable confidence.</p>
+                <div class="price">$31.03</div>
+                <a href="https://pixelwondershub.etsy.com" target="_blank" class="btn" style="width: 80%;">Reprogram Your Mind</a>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="card">
+                <h3>Laws of Abundance ⚡</h3>
+                <p>Quantum self-mastery for those who realize that financial success starts from within.</p>
+                <div class="price">$14.89</div>
+                <a href="https://pixelwondershub.etsy.com" target="_blank" class="btn" style="width: 80%;">Discover Mastery Secrets</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Stage 4: Trust & Authority -->
+    <section class="trust-section">
+        <h2 style="color: var(--gold-accent);">Why Our Systems Dominate?</h2>
+        <p><strong>Zero Fluff:</strong> Highly concentrated information you can apply the exact same day.</p>
+        <p><strong>Instant Access:</strong> Get your files immediately after secure payment and start working.</p>
+        <p><strong>100% Secure 🔒:</strong> All payments are processed through Etsy's global gateway, ensuring your data is completely safe.</p>
+    </section>
+
+    <!-- Stage 5: The Ultimatum CTA -->
+    <section class="cta-section">
+        <h2>The Choice Is Yours... Will You Stay In The Same Loop Tomorrow?</h2>
+        <p>Every day you spend hesitating is a missed opportunity to build your financial and mental independence. Successful people create their own opportunities.</p>
+        <br>
+        <a href="https://pixelwondershub.etsy.com" target="_blank" class="btn" style="font-size: 1.4rem; padding: 20px 50px;">Go To Secure Store & Start Transformation Now</a>
+    </section>
+
+</body>
+</html>
